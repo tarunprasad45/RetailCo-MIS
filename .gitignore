@@ -1,0 +1,30 @@
+# Virtual environments
+venv/
+.env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# SQLite
+*.db
+
+# Generated processed files
+data/processed/*
+!data/processed/.gitkeep
+
+# Generated reports
+reports/*.xlsx
+reports/*.txt
+!reports/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Notebook cache
+.ipynb_checkpoints/
